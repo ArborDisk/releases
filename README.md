@@ -2,7 +2,7 @@
 
 [ArborDisk](https://arbordisk.com) shows what fills your disk, in a desktop app and in the terminal. This repository holds the downloads. The source code is not public.
 
-Get the newest version from the [releases page](https://github.com/ArborDisk/releases/releases). The first release is coming soon.
+Get the newest version from the [releases page](https://github.com/ArborDisk/releases/releases).
 
 | System | File |
 | :--- | :--- |
