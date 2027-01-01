@@ -20,7 +20,7 @@ You need a paid license to use the Pro features.
 
 Keep your license key and certificates private. You cannot sell, rent or share them outside the seats you bought.
 
-We can stop new activations of a license when its payment is refunded or reversed, or when its key is shared against this agreement. A license whose payment was fully refunded has ended, and you must stop using the Pro features.
+We can stop new activations of a license when its payment is refunded or reversed, or when its key is shared against this agreement. A license whose payment was fully refunded has ended, and you must stop using the Pro features. Later versions of ArborDisk do not accept it.
 
 ## 3. What you cannot do
 
